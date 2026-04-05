@@ -1,0 +1,1 @@
+# https-github.com-code-trading-mt4-macd-simulator-spm-a2ty_o01.29997173.0.0.b77ec921YhultQ
